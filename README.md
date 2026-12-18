@@ -1,9 +1,8 @@
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen)](https://github.com/dein-repo)
-[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-
 # AI Music Identifier (Picard-Plugin)
 
-**KI-gestütztes Tagging für MusicBrainz Picard – lokal, schnell, datenschutzfreundlich.**
+**Picard-Plugin: Musik-Erkennung per AcoustID plus Genre/Mood-Tagging mit lokalem Ollama, ohne Cloud.**
+
+> **Status: experimentell.** Die Abfrage über Ollama hat sich in der Praxis als zu langsam erwiesen.
 
 ---
 
@@ -77,7 +76,7 @@
 
 ## 📄 Lizenz & Beitrag
 
-MIT-Lizenz. Beiträge willkommen! Siehe [CONTRIBUTING.md] und Issues.
+MIT-Lizenz. Fehler und Ideen gerne als Issue.
 
 ---
 
